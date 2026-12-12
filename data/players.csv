@@ -21,6 +21,7 @@ player_id,full_name
 00-0028872,Johnny Hekker
 00-0028986,Case Keenum
 00-0029255,Bobby Wagner
+00-0029316,Kelvin Beachum
 00-0029592,Kevin Zeitler
 00-0029597,Justin Tucker
 00-0029604,Kirk Cousins
@@ -31,6 +32,7 @@ player_id,full_name
 00-0029714,Andrew DePaola
 00-0029822,Brandon McManus
 00-0029892,Kyle Juszczyk
+00-0029963,Chris Hubbard
 00-0030035,Adam Thielen
 00-0030061,Zach Ertz
 00-0030070,John Jenkins
@@ -167,6 +169,7 @@ player_id,full_name
 00-0033376,Patrick Ricard
 00-0033381,Adam Butler
 00-0033393,Kenny Moore II
+00-0033400,Matt Haack
 00-0033439,Pharaoh Brown
 00-0033463,Carl Lawson
 00-0033523,Jonathan Allen
@@ -208,6 +211,7 @@ player_id,full_name
 00-0033886,T.J. Watt
 00-0033890,Budda Baker
 00-0033891,Zay Jones
+00-0033897,Joe Mixon
 00-0033901,Ethan Pocic
 00-0033902,Tanoh Kpassagnon
 00-0033904,Dion Dawkins
@@ -246,7 +250,7 @@ player_id,full_name
 00-0034264,Jalyn Holmes
 00-0034270,Tyler Conklin
 00-0034272,Marquez Valdes-Scantling
-00-0034275,Foley Fatukasi
+00-0034275,Folorunso Fatukasi
 00-0034277,DeShon Elliott
 00-0034278,Tremon Smith
 00-0034285,Zach Sieler
@@ -411,7 +415,7 @@ player_id,full_name
 00-0035270,Amani Oruwariye
 00-0035272,Andrew Van Ginkel
 00-0035276,Blake Cashman
-00-0035277,Mike Jackson
+00-0035277,Michael Jackson
 00-0035278,Byron Cowart
 00-0035279,Charles Omenihu
 00-0035280,Jake Bailey
@@ -1106,6 +1110,7 @@ player_id,full_name
 00-0037830,Samuel Womack
 00-0037831,Nick Zakelj
 00-0037832,Kalia Davis
+00-0037833,Tariq Castro-Fields
 00-0037834,Brock Purdy
 00-0037835,Luke Goedeke
 00-0037837,Calvin Austin III
@@ -1934,6 +1939,7 @@ player_id,full_name
 00-0040045,Alijah Clark
 00-0040046,Rivaldo Fairweather
 00-0040049,Josh Kelly
+00-0040053,Tyrone Broden
 00-0040054,Seth Coleman-Lyles
 00-0040055,Jalan Gaines
 00-0040056,Jared Ivey
